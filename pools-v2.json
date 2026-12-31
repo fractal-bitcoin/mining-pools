@@ -1427,5 +1427,12 @@
     ],
     "tags": ["PoolBTC", "minersme-fb", "fbpool.io"],
     "link": "https://poolbtc.io"
+  },
+  {
+    "id": 1022,
+    "name": "Splash Pool",
+    "addresses": [],
+    "tags": ["-=\\+SplashPool\\+=-"],
+    "link": "https://splashpool.us"
   }
 ]
